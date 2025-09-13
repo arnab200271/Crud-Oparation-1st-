@@ -1,0 +1,8 @@
+1>https://swarupapp.in/third/api_stream/edit/38/
+2>https://swarupapp.in/third/api_stream/edit/38/ method:put {name:"", description:"",image:""}
+3>https://swarupapp.in/third/api_stream/list/
+4>https://swarupapp.in/third/api_stream/add/
+
+
+
+https://swarupapp.in/third/account/register/   {   "email": "peter@gmail.com",   "username": "peter123",   "first_name": "Peter",   "last_name": "Parkar",   "password": "Qwerty@1",   "password_confirm": "Qwerty@1",   "role": "professor" }   https://swarupapp.in/third/account/login/   {     "email": "peter@gmail.com",     "password": "Qwerty@1" }   https://swarupapp.in/third/account/logout/
